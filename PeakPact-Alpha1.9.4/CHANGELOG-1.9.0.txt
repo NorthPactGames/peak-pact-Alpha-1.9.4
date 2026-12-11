@@ -1,0 +1,16 @@
+Peak Pact Alpha 1.9.0 (patch D)
+Blizzard Pact season: AUTO 03.12.2026 00:00 — 15.01.2027 23:59
+- Buttons show/hide automatically by date
+- Season end forces leave event diff
+
+Gameplay:
+- Snowman / gingerbread enemies in Blizzard
+- HC Snow Boss + freeze ~10s
+- NY gift crate loot table + grant on event win
+- Triple container spin (up to 3, take or spin again)
+- Custom maps editor (local save/publish list)
+
+Weapons:
+- TT rebalance, PM pistol
+
+Next: shared online map browser, fuller HY/DE/BE strings, polish freeze VFX

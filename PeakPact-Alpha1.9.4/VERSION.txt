@@ -1,0 +1,4 @@
+Peak Pact Alpha 1.9.4
+- Fixed Install-PeakPact.bat (no errors, auto-start)
+- Horror Loop fully hidden until 11.10.2027
+- Classic music on desktop; Blizzard = Jingle Bells; Horror track only in season
